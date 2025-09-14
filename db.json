@@ -1,0 +1,10 @@
+{
+  "expenses": [
+    {
+      "id": "ac01e65d-5311-4061-ac15-ba215376d2e3",
+      "amount": "dd",
+      "date": "2025-09-14T22:08:12.867Z",
+      "description": "some description"
+    }
+  ]
+}
